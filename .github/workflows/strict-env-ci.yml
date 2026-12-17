@@ -1,0 +1,27 @@
+name: strict-env CI
+
+on:
+  push:
+    paths:
+      - 'strict-env/**'
+      - '.github/workflows/strict-env-ci.yml'
+  pull_request:
+    paths:
+      - 'strict-env/**'
+      - '.github/workflows/strict-env-ci.yml'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18.x, 20.x, 22.x]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run tests (zero dependencies)
+        working-directory: strict-env
+        run: node --test

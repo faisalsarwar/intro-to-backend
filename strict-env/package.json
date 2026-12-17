@@ -1,0 +1,45 @@
+{
+  "name": "strict-env",
+  "version": "0.1.0",
+  "description": "Validate and type your environment variables at startup. Zero dependencies, fail fast, readable errors.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "environment-variables",
+    "dotenv",
+    "config",
+    "configuration",
+    "validation",
+    "validate",
+    "12factor",
+    "zero-dependency",
+    "esm"
+  ],
+  "author": "Faisal Sarwar Al Balushi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalsarwar/intro-to-backend.git",
+    "directory": "strict-env"
+  },
+  "bugs": {
+    "url": "https://github.com/faisalsarwar/intro-to-backend/issues"
+  },
+  "homepage": "https://github.com/faisalsarwar/intro-to-backend/tree/main/strict-env#readme"
+}
